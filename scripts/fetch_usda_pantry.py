@@ -26,7 +26,7 @@ def request(path: str, body: dict) -> dict:
     if not key: raise RuntimeError("USDA_FDC_API_KEY is required")
     raw = json.dumps(body).encode()
     req = Request("https://api.nal.usda.gov/fdc/v1/" + path + "?api_key=" + key,
-                  data=raw, headers={"Content-Type":"application/json", "User-Agent":"MealMapper/0.1"}, method="POST")
+                  data=raw, headers={"Content-Type":"application/json", "User-Agent":"MealMapper/1.0.0 (https://github.com/teopaleface/Meal-Mapper)"}, method="POST")
     with urlopen(req, timeout=3) as response: return json.load(response)
 
 def query_for(ingredient: str) -> str:

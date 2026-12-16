@@ -19,9 +19,8 @@ from typing import Any
 
 API_URL = "https://en.wikibooks.org/w/api.php"
 USER_AGENT = (
-    "FoodGraphCourseDemo/0.1 "
-    "(educational local snapshot; "
-    "https://github.com/teopaleface/foodgraph-kg-assistant)"
+    "MealMapper/1.0.0 (educational local snapshot; "
+    "https://github.com/teopaleface/Meal-Mapper)"
 )
 FILE_LINK = re.compile(r"\[\[(?:File|Image):([^]|\n]+)", re.I)
 IMAGE_FIELD = re.compile(
